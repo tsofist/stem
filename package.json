@@ -1,6 +1,6 @@
 {
   "name": "@tsofist/stem",
-  "version": "10.4.1",
+  "version": "10.4.2",
   "description": "Core basics for TypeScript applications",
   "author": "Andrew Berdnikov <tsofistgudmen@gmail.com>",
   "license": "LGPL-3.0",
